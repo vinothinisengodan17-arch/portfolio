@@ -1,0 +1,26 @@
+body{
+
+   background-image: url(cv1image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width:80vw;
+    height:95vh;
+}
+header{
+    padding-top: 20px;
+    text-align: center;
+    margin-left: 20%;
+    
+}
+.one{
+    margin-left: 30px;
+}
+.one {
+    width: 700px;
+    margin-left: 30%;
+    padding: 30px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
